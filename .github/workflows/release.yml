@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   create-release:
-    uses: zotero-plugin-dev/workflows/.github/workflows/release-plugin.yml@899417a9d7f9453df25d4241d4ee16a70a743e58
+    uses: zotero-plugin-dev/workflows/.github/workflows/release-plugin.yml@8a3af24deb82e32c79135302f46e74c9cdf95d9c
     # You can customize any of the inputs here.
     # If you omit an input, its default value will be used.
     with:
